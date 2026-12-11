@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "584095548754",
+    "project_id": "soundsong",
+    "storage_bucket": "soundsong.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:584095548754:android:6133dce7aa7aef8d22a68b",
+        "android_client_info": {
+          "package_name": "com.example.sound_song_uas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1bUDYug2WUSiV7XcQHfHcpLrDZ33x2KI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
